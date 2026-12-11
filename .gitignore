@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+models/*.keras
+models/*.json
+outputs/*
+!outputs/.gitkeep
+dataset/raw/**/*.jpg
+dataset/raw/**/*.jpeg
+dataset/raw/**/*.png
+dataset/raw/**/*.webp
+dataset/*_manifest.csv
